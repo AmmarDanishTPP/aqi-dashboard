@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AQI Tracker Pro - Sistem Pemantauan Kualiti Udara</title>
+    
+    <!-- Pautan ke fail CSS dan Pustaka Carta Chart.js (CDN) -->
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- Bahagian Header Aplikasi -->
+    <header>
+        <div class="header-text">
+            <h1>AQI Tracker Pro</h1>
+            <p class="subtitle">Sistem Pemantauan Kualiti Udara Masa Nyata</p>
+        </div>
+        
+        <div class="header-info">
+            <!-- Box Lokasi -->
+            <span class="location-badge">📍 Lokasi : Kuala Lumpur</span>
+            <!-- Box Status Sambungan API (Akan diubah oleh JS) -->
+            <span id="api-status" class="status-badge">
+                <strong>Status:</strong> Sedang Memuatkan...
+            </span>
+        </div>
+    </header>
+
+    <main>
+        <!-- Bahagian Kad Statistik -->
+        <section class="stats-container">
+            <div class="card">
+                <h3>Jumlah Sampel (24j)</h3>
+                <p id="total-sampel">-</p>
+            </div>
+            <div class="card">
+                <h3>Purata Indeks AQI</h3>
+                <p id="purata-aqi">-</p>
+            </div>
+        </section>
+
+        <!-- Bahagian Paparan Carta -->
+        <section class="chart-container">
+            <div class="chart-header">
+                <h2>Trend Kualiti Udara (24 Jam Terakhir)</h2>
+            </div>
+            <canvas id="aqiChart"></canvas>
+        </section>
+    </main>
+
+    <!-- Pautan ke fail JavaScript (Diletakkan di akhir body untuk prestasi) -->
+    <script src="script.js"></script>
+</body>
+</html>
